@@ -1,0 +1,6 @@
+{
+  "name": "IbadahKu",
+  "description": "Aplikasi Al-Qur'an, Jadwal Sholat, Yasin, Tahlil, Puasa Sunnah dan Doa Harian dengan desain antarmuka yang bersih.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
